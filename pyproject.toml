@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neural-net-visualizer"
+version = "0.1.0"
+description = "A tiny neural network from scratch in NumPy, with ASCII training dashboards in your terminal"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sirisha Pinisetti" }]
+keywords = ["neural-network", "backpropagation", "numpy", "machine-learning", "visualization"]
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+neural-net-visualizer = "neural_net_visualizer.cli:main"
+
+[tool.setuptools]
+packages = ["neural_net_visualizer"]
